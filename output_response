@@ -1,0 +1,8 @@
+{
+  "input_received": {
+    "review": "Mind-blowing visuals and great acting!",
+    "sentiment_score": 0.85
+  },
+  "predicted_rating": 4.87,
+  "status": "success"
+}
